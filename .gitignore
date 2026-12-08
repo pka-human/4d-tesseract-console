@@ -1,0 +1,4 @@
+/tesseract
+*.o
+*.d
+/tests/test_render
